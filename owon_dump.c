@@ -8,8 +8,10 @@
 // gcc -O2 -Wall -Wextra owon_dump.c -o owon_dump $(pkg-config --cflags --libs libusb-1.0
 
 // usage
-// ./owon_dump STARTBMP screen.bmp
+// ./owon_dump START wave.spb
 // ./owon_dump STARTBIN wave.bin
+// ./owon_dump STARTBMP screen.bmp
+// ./owon_dump STARTMEMDEPTH deep.bin
 
 #define OWON_VID        0x5345
 #define OWON_PID        0x1234
